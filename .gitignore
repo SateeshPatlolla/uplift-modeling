@@ -1,0 +1,215 @@
+# =========================================================
+# .gitignore for Data Science / Machine Learning projects
+# =========================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+.python-version
+# Pipenv / Poetry / PDM / uv (lock files are usually committed; uncomment if not)
+# Pipfile.lock
+# poetry.lock
+# pdm.lock
+# uv.lock
+.pdm-python
+.pdm-build/
+
+# ---------- Jupyter / IPython ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+# Uncomment to ignore notebook outputs exported as scripts/HTML
+# *.nbconvert.ipynb
+
+# ---------- R (if you mix R into the project) ----------
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj
+
+# ---------- Data ----------
+# Keep folder structure with .gitkeep files; ignore contents.
+data/*
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
+
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.xlsx
+*.xls
+*.sav
+*.sas7bdat
+*.dta
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+# Allow small sample/reference data explicitly, e.g.:
+# !data/sample/*.csv
+
+# ---------- Models & artifacts ----------
+models/*
+!models/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.sav
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.pb
+*.tflite
+*.bin
+*.npy
+*.npz
+checkpoints/
+saved_models/
+
+# ---------- Experiment tracking ----------
+mlruns/
+mlartifacts/
+wandb/
+lightning_logs/
+tb_logs/
+runs/
+outputs/
+multirun/
+.neptune/
+.clearml/
+.aim/
+optuna*.db
+
+# ---------- DVC ----------
+# DVC tracks large files itself; keep .dvc files, ignore cache
+.dvc/cache/
+.dvc/tmp/
+.dvc/plots/
+
+# ---------- Reports / generated outputs ----------
+reports/figures/*
+!reports/figures/.gitkeep
+*.log
+logs/
+
+# ---------- Secrets & config ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.json
+service-account*.json
+.aws/
+.databrickscfg
+config.local.*
+*.local.yaml
+*.local.yml
+
+# ---------- Testing / linting / type-checking ----------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ---------- Docs ----------
+docs/_build/
+site/
+
+# ---------- Cache / temp ----------
+.cache/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+tmp/
+temp/
+catboost_info/
+.spark-warehouse/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ---------- IDEs & editors ----------
+.vscode/
+!.vscode/settings.json.example
+.idea/
+*.iml
+.spyderproject
+.spyproject
+.ropeproject
+*.sublime-project
+*.sublime-workspace
+
+# ---------- OS files ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
